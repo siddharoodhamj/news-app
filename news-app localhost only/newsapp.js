@@ -1,4 +1,4 @@
-const API_KEY =  "60947cac199341f9a8e2bf4fa7bc6d50";
+// API_KEY is now loaded from config.js file
 const url = "https://newsapi.org/v2/everything?q=";
 
 window.addEventListener("load", () => fetchNews("Technology"));
